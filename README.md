@@ -43,7 +43,7 @@ Disclaimer: The CPU and GPU selected for this build are not the most power-effic
 - iVentoy to host network booting
 - Gmail-based server event notifications with archival alert logging
 - UPS monitoring so that, should the generator fail to kick on, Azazel will trigger a graceful shutdown
-- Windows 10 VM with Nero Video, Handbrake, and MediaInfo for disc authoring and burning (up to 50GB Blu-Ray discs)
+- Windows 10 VM with Nero Video, Handbrake, Shutter Encoder, and MediaInfo for disc authoring and burning (up to 50GB Blu-Ray discs)
 - Internal DNS resolution via AdGuard on router
   
 ### Data Loss Prevention  
@@ -111,3 +111,5 @@ As of today, this is as far as this project has gone. However, that's not to say
 9/22/2026 - Updated Network Diagram, added VM info, updated array capacity to 7TB, updated router location, updated drive allocation DB image
 
 9/24/2026 - Added DNS image, specified AdGuard as DNS host
+
+9/26/2026 - Added Shutter Encoder
