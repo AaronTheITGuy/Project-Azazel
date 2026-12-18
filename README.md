@@ -42,9 +42,10 @@ Disclaimer: The CPU and GPU selected for this build are not the most power-effic
 - Tailscale for remote access  
 - iVentoy to host network booting
 - Gmail-based server event notifications with archival alert logging
-- UPS monitoring so that, should the generator fail to kick on, Azazel will trigger a graceful shutdown
-- Windows 10 VM with Nero Video, Handbrake, Shutter Encoder, and MediaInfo for disc authoring and burning (up to 50GB Blu-Ray discs)
+- UPS monitoring so that Azazel will trigger a graceful shutdown in the event of a power outage
+- Windows 10 VM with Nero Vide, Shutter Encoder, and MediaInfo for disc authoring and burning (up to 50GB Blu-Ray discs)
 - Internal DNS resolution via AdGuard on router
+- Handbrake container complete with a profile specialized for disc burning and an automatic video conversion configuration. Version used is “HandBrake-for-Nvidia” for out-of-the-box Nvidia compatibility 
   
 ### Data Loss Prevention  
 - Previously mentioned redundancy in my array and cache  
@@ -113,3 +114,5 @@ As of today, this is as far as this project has gone. However, that's not to say
 9/24/2026 - Added DNS image, specified AdGuard as DNS host
 
 9/26/2026 - Added Shutter Encoder
+
+12/18/2026 - Removed mention of generator post-move, removed handbrake in VM and replaced with dedicated container
