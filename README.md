@@ -51,7 +51,7 @@ Disclaimer: The CPU and GPU selected for this build are not the most power-effic
 - Previously mentioned redundancy in my array and cache  
 - External USB 3.0 SSD (NTFS) to store backups of:  
   - My main PC's boot drive (automatic, monthly)  
-  - Unraid's boot USB (automatic, monthly)  
+  - Unraid's boot volume (automatic, monthly)  
   - Appdata folder on the cache SSD (automatic, monthly)  
   - Recovery database  
   - Data recovery map
