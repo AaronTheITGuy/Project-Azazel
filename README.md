@@ -45,7 +45,20 @@ Disclaimer: The CPU and GPU selected for this build are not the most power-effic
 - UPS monitoring so that Azazel will trigger a graceful shutdown in the event of a power outage
 - Windows 10 VM with Nero Vide, Shutter Encoder, and MediaInfo for disc authoring and burning (up to 50GB Blu-Ray discs)
 - Internal DNS resolution via AdGuard on router
-- Handbrake container complete with a profile specialized for disc burning and an automatic video conversion configuration. Version used is “HandBrake-for-Nvidia” for out-of-the-box Nvidia compatibility 
+- Handbrake container complete with a profile specialized for disc burning and an automatic video conversion configuration. Version used is “HandBrake-for-Nvidia” for out-of-the-box Nvidia compatibility
+
+### Plugins
+- Appdata Backup
+- CA Mover Tuning
+- Tailscale (redundancy in case the docker container fails in any way)
+- Community Applications
+- File Activity V2
+- GPU Statistics
+- Nvidia Driver
+- Open Files V2
+- Spinup Tracer
+- Unassigned Devices
+- User Scripts
   
 ### Data Loss Prevention  
 - Previously mentioned redundancy in my array and cache  
@@ -116,3 +129,5 @@ As of today, this is as far as this project has gone. However, that's not to say
 9/26/2026 - Added Shutter Encoder
 
 12/18/2026 - Removed mention of generator post-move, removed handbrake in VM and replaced with dedicated container
+
+12/23/2026 - Added “Plugins” section
